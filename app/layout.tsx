@@ -1,6 +1,7 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
 import { Inter } from 'next/font/google'
+import { SmartsuppChat } from '@/components/site/smartsupp-chat'
 import { SITE_ORIGIN } from '@/lib/site-config'
 import './globals.css'
 
@@ -34,6 +35,7 @@ export default function RootLayout({
     <html lang="en" className={`${inter.variable} light scroll-smooth bg-background`}>
       <body className="font-sans antialiased">
         {children}
+        <SmartsuppChat />
         {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>
     </html>
